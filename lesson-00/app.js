@@ -42,42 +42,15 @@ function Card(question, answer, objective) {
     return "Obj " + this.objective + " | " + getDomain(this.objective);
   };
 
-const deck = [
-  new Card(
-    'What does "5" + 3 evaluate to?',
-    '"53" -- the + operator links strings when one operand is a string',
-    "1.1"
-  ),
-  new Card(
-    "What does a++ do?",
-    "Post-increment -- returns the current value of a, then adds 1",
-    "1.1"
-  ),
-  new Card(
-    "What does typeof null return?",
-    '"object" -- a well-known historical bug in JavaScript',
-    "2.1"
-  ),
-  new Card(
-    "What does typeof NaN return?",
-    '"number" -- NaN means Not-a-Number',
-    "2.1"
-  ),
-  new Card(
-    'What does "5" == 5 evaluate to?',
-    "true -- loose equality (==) converts types before comparing",
-    "3.1"
-  ),
-  new Card(
-    'What does "5" === 5 evaluate to?',
-    "false -- strict equality (===) checks both value and data type",
-    "3.1"
-  ),
-  new Card(
-    "What does NaN === NaN evaluate to?",
-    "false -- NaN is never equal to anything, including itself",
-    "3.1"
-  ),
-  new Card(
-    ""
-  )];
+let deck = [
+    new Card('"5" + 3', "53 -- a string plus a number with join the two together", "1.1"),
+    new Card("a++", "postfix -- adding one to a after it's used", "1.1"),
+    new Card("typeof null", "object -- null always returns as an object", "2.1"),
+    new Card("typeof NaN", "number -- NaN is used for numbers", "2.1"),
+    new Card('"5" == 5', "true -- double equal looks past the string and sees the values (5)", "3.1"),
+    new Card('"5" === 5', "false -- triple equal is more strict so it differentiates the string and number", "3.1"),
+    new Card("NaN === NaN", "true -- NaN is equal to itself", "3.1"),
+    new Card('parseInt("3.9")', "3 -- parseInt only takes the integer", "2.1"),
+    new Card("toFixed type", "string -- toFixed always returns a string", "2.1"),
+    new Card("Math.round(-2.5)", "-2 -- rounding a negative moves it up or to the left of the number line", "2.4"),
+];
